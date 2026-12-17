@@ -1,0 +1,188 @@
+% --- UNIVERSAL PREAMBLE BLOCK ---
+\documentclass[9.5pt, letterpaper]{article}
+\usepackage[letterpaper, top=0.45in, bottom=0.45in, left=0.58in, right=0.58in]{geometry}
+\usepackage{fontspec}
+\usepackage[english, bidi=basic, provide=*]{babel}
+\babelprovide[import, onchar=ids fonts]{english}
+\babelfont{rm}{Noto Sans}
+
+% --- PACKAGES ---
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+% --- COLOR PALETTE (Professional Navy/Blue) ---
+\definecolor{navyhead}{RGB}{15, 32, 67}
+\definecolor{accentblue}{RGB}{29, 78, 137}
+\definecolor{darktext}{RGB}{34, 34, 34}
+\definecolor{mutedgray}{RGB}{90, 95, 105}
+
+% --- CUSTOM SECTION HEADER ---
+\newcommand{\sectionheader}[1]{%
+  \vspace{5pt}%
+  {\fontsize{9.2pt}{10.5pt}\selectfont\bfseries\color{navyhead}#1}\\[-4.5pt]%
+  {\color{accentblue}\rule{\linewidth}{0.8pt}}%
+  \vspace{2.5pt}%
+}
+
+% --- LIST & SPACING SETTINGS ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=11pt, itemsep=1.2pt, parsep=0pt, topsep=1.5pt, partopsep=0pt}
+\pagestyle{empty}
+
+\begin{document}
+
+% --- HEADER BLOCK ---
+\noindent
+{\fontsize{18pt}{20pt}\selectfont\bfseries\color{navyhead} BHAVESH BAROT}\\[2pt]
+{\fontsize{9.5pt}{11pt}\selectfont\bfseries\color{accentblue} Mobile Architect \& Technical Lead \ $|$ \ Native iOS $\cdot$ Cross-Platform $\cdot$ AI-Driven}\\[2.5pt]
+{\fontsize{8.0pt}{10pt}\selectfont\color{darktext}
+  Ahmedabad, India \ $|$ \ Phone: \textbf{+91 9724667687} \ $|$ \ Email: \href{mailto:bhaveshbarot01@gmail.com}{\textbf{bhaveshbarot01@gmail.com}}\\[1pt]
+  LinkedIn: \href{https://linkedin.com/in/bhavesh-barot-b0a164184}{\textbf{linkedin.com/in/bhavesh-barot-b0a164184}} \ $|$ \ GitHub: \href{https://github.com/bhavesh2706}{\textbf{github.com/bhavesh2706}} \ $|$ \ Portfolio: \href{https://bhavesh2706.github.io/portfolio/}{\textbf{bhavesh2706.github.io/portfolio}}
+}
+
+\vspace{1pt}
+
+% --- PROFESSIONAL SUMMARY ---
+\sectionheader{PROFESSIONAL SUMMARY}
+{\fontsize{8.3pt}{10.6pt}\selectfont\color{darktext}
+\textbf{Native iOS $\cdot$ Cross-Platform $\cdot$ AI-Driven} Mobile Architect and Technical Lead with \textbf{11+ years} of experience shipping \textbf{40+ production applications} for international teams. Grounded in a deep \textbf{native iOS} foundation with cross-platform leadership across \textbf{React Native, Flutter, and tvOS}, applying \textbf{AI-driven engineering workflows ($\sim$35\% faster delivery)} backed by strict quality gates. Approaches every engagement with a product mindset---from \textbf{business need $\rightarrow$ product resolution $\rightarrow$ architecture $\rightarrow$ shipped outcome}. Currently freelancing on a live client project while building original products, with \textbf{immediate availability} for full-time \textbf{Mobile Architect / Technical Lead} roles and selective freelance engagements; open to \textbf{remote worldwide and relocation}.\\[1.5pt]
+{\fontsize{7.8pt}{9.6pt}\selectfont\color{mutedgray}\textit{NDA Note:} Most client source code is private under NDA; public GitHub and CocoaPods/NPM packages reflect production engineering standards, and I am happy to walk through architecture decisions in a technical interview.}
+}
+
+% --- TECHNICAL SKILLS (NATIVE iOS FIRST) ---
+\sectionheader{TECHNICAL SKILLS}
+\renewcommand{\arraystretch}{0.95}
+\begin{tabularx}{\linewidth}{@{} p{2.9cm} X @{}}
+  {\bfseries\color{navyhead}\fontsize{8.2pt}{10.2pt}\selectfont Native iOS:} & {\fontsize{8.2pt}{10.2pt}\selectfont\color{darktext} Swift, Objective-C, UIKit, SwiftUI (Familiar), AVFoundation, CallKit, PushKit, Core Data, tvOS, Secure Enclave} \\
+  {\bfseries\color{navyhead}\fontsize{8.2pt}{10.2pt}\selectfont Cross-Platform:} & {\fontsize{8.2pt}{10.2pt}\selectfont\color{darktext} React Native (5+ yrs), Flutter, TypeScript, Redux / RTK, React Query, Firebase} \\
+  {\bfseries\color{navyhead}\fontsize{8.2pt}{10.2pt}\selectfont Web Frontend:} & {\fontsize{8.2pt}{10.2pt}\selectfont\color{darktext} React (Basic Frontend Web), JavaScript / TypeScript, HTML / CSS, component-based UI, REST \& real-time API integration} \\
+  {\bfseries\color{navyhead}\fontsize{8.2pt}{10.2pt}\selectfont Architecture:} & {\fontsize{8.2pt}{10.2pt}\selectfont\color{darktext} MVVM, Clean Architecture, Modular Architecture, Offline-First Sync} \\
+  {\bfseries\color{navyhead}\fontsize{8.2pt}{10.2pt}\selectfont Streaming / AV:} & {\fontsize{8.2pt}{10.2pt}\selectfont\color{darktext} AVKit, AirPlay, Chromecast, DRM, Offline Downloads, OTT} \\
+  {\bfseries\color{navyhead}\fontsize{8.2pt}{10.2pt}\selectfont Security:} & {\fontsize{8.2pt}{10.2pt}\selectfont\color{darktext} Biometrics (Face ID / Touch ID), Cryptography, DLT, Encryption} \\
+  {\bfseries\color{navyhead}\fontsize{8.2pt}{10.2pt}\selectfont Backend / APIs:} & {\fontsize{8.2pt}{10.2pt}\selectfont\color{darktext} REST APIs, WebSockets, Firebase, GraphQL (Basic), Go (Basic)} \\
+  {\bfseries\color{navyhead}\fontsize{8.2pt}{10.2pt}\selectfont CI/CD \& Release:} & {\fontsize{8.2pt}{10.2pt}\selectfont\color{darktext} Fastlane, GitHub Actions, TestFlight, App Store Connect, Google Play Console} \\
+  {\bfseries\color{navyhead}\fontsize{8.2pt}{10.2pt}\selectfont AI Tools:} & {\fontsize{8.2pt}{10.2pt}\selectfont\color{darktext} Cursor, GitHub Copilot, Claude Code, ChatGPT} \\
+  {\bfseries\color{navyhead}\fontsize{8.2pt}{10.2pt}\selectfont Leadership:} & {\fontsize{8.2pt}{10.2pt}\selectfont\color{darktext} Team Lead (6--8 engineers), Architecture Reviews, Mentorship, Agile} \\
+\end{tabularx}
+
+% --- PROFESSIONAL EXPERIENCE ---
+\sectionheader{PROFESSIONAL EXPERIENCE}
+
+% Job 1
+\begin{tabularx}{\linewidth}{@{} X r @{}}
+  {\fontsize{8.9pt}{10.5pt}\selectfont\bfseries\color{navyhead} Independent Mobile Architect $\cdot$ Product Builder} \ $|$ \ {\fontsize{8.5pt}{10.5pt}\selectfont\color{accentblue}\textbf{Self-employed}} & {\fontsize{8.0pt}{10pt}\selectfont\color{mutedgray} Nov 2026 -- Present \ $|$ \ Remote $\cdot$ Ahmedabad, India} \\
+\end{tabularx}
+\begin{itemize}
+  \fontsize{8.2pt}{10.2pt}\selectfont\color{darktext}
+  \item Building original mobile and software products end-to-end (business need $\rightarrow$ architecture $\rightarrow$ release).
+  \item Delivering a concurrent freelance engagement with full architecture and technical delivery ownership.
+  \item Immediately available for full-time roles; taking selective freelance engagements across \textbf{iOS, React Native/Flutter, OTT, security/identity, and CI/CD}.
+\end{itemize}
+
+\vspace{2.5pt}
+
+% Job 2
+\begin{tabularx}{\linewidth}{@{} X r @{}}
+  {\fontsize{8.9pt}{10.5pt}\selectfont\bfseries\color{navyhead} Team Lead \& Mobile Architect} \ $|$ \ {\fontsize{8.5pt}{10.5pt}\selectfont\color{accentblue}\textbf{Saeculum Solutions Pvt Ltd}} & {\fontsize{8.0pt}{10pt}\selectfont\color{mutedgray} Feb 2022 -- Nov 2026 \ $|$ \ Ahmedabad, India} \\
+\end{tabularx}
+\begin{itemize}
+  \fontsize{8.2pt}{10.2pt}\selectfont\color{darktext}
+  \item Directed architecture for \textbf{10+ production apps} using MVVM, Clean Architecture, modular design, and offline-first sync.
+  \item Architected \textbf{DLT decentralized identity} with biometrics (Face ID / Touch ID), cryptographic keys, and portable encrypted storage.
+  \item Introduced \textbf{AI-assisted engineering practices} achieving \textbf{$\sim$35\% faster delivery} with disciplined review and quality gates.
+  \item Implemented \textbf{Fastlane CI/CD} pipelines for App Store and Google Play deployments across \textbf{10+ apps}.
+  \item Led a team of \textbf{6--8 engineers}; delivered \textbf{100\% on-time sprints} across \textbf{10+ international accounts} with \textbf{$\sim$90\% client satisfaction}.
+  \item Achieved \textbf{$\sim$25\% crash-rate reduction} through Xcode Instruments profiling and performance optimization.
+\end{itemize}
+
+\vspace{2.5pt}
+
+% Job 3
+\begin{tabularx}{\linewidth}{@{} X r @{}}
+  {\fontsize{8.9pt}{10.5pt}\selectfont\bfseries\color{navyhead} Senior iOS Developer \& Flutter Developer \& Team Lead} \ $|$ \ {\fontsize{8.5pt}{10.5pt}\selectfont\color{accentblue}\textbf{ADSquare Technology Pvt Ltd}} & {\fontsize{8.0pt}{10pt}\selectfont\color{mutedgray} Oct 2020 -- Feb 2022 \ $|$ \ Ahmedabad, India} \\
+\end{tabularx}
+\begin{itemize}
+  \fontsize{8.2pt}{10.2pt}\selectfont\color{darktext}
+  \item Built and shipped \textbf{3 production iOS/Flutter apps}, achieving a \textbf{$\sim$25\% engagement lift} via APNs and FCM optimization.
+  \item Conducted \textbf{50+ code reviews}, driving \textbf{$\sim$30\% fewer recurring defects} across mobile releases.
+  \item Sustained \textbf{$\sim$90\% client satisfaction} across \textbf{3 accounts} through consistent communication and milestone delivery.
+\end{itemize}
+
+\vspace{2.5pt}
+
+% Job 4
+\begin{tabularx}{\linewidth}{@{} X r @{}}
+  {\fontsize{8.9pt}{10.5pt}\selectfont\bfseries\color{navyhead} Senior iOS Developer (Team Lead)} \ $|$ \ {\fontsize{8.5pt}{10.5pt}\selectfont\color{accentblue}\textbf{Pacific Global Solutions}} & {\fontsize{8.0pt}{10pt}\selectfont\color{mutedgray} Nov 2018 -- Oct 2020 \ $|$ \ Ahmedabad, India} \\
+\end{tabularx}
+\begin{itemize}
+  \fontsize{8.2pt}{10.2pt}\selectfont\color{darktext}
+  \item Delivered \textbf{2 flagship iOS apps} with \textbf{$\sim$20\% faster load times} and \textbf{$\sim$15\% retention improvement}.
+  \item Led a \textbf{3-member iOS team} with \textbf{100\% on-time delivery} across \textbf{8 release cycles}.
+\end{itemize}
+
+\vspace{2.5pt}
+
+% Job 5
+\begin{tabularx}{\linewidth}{@{} X r @{}}
+  {\fontsize{8.9pt}{10.5pt}\selectfont\bfseries\color{navyhead} Senior iOS Developer} \ $|$ \ {\fontsize{8.5pt}{10.5pt}\selectfont\color{accentblue}\textbf{Ecosmob Technologies Pvt Ltd}} & {\fontsize{8.0pt}{10pt}\selectfont\color{mutedgray} Jan 2018 -- Oct 2018 \ $|$ \ Ahmedabad, India} \\
+\end{tabularx}
+\begin{itemize}
+  \fontsize{8.2pt}{10.2pt}\selectfont\color{darktext}
+  \item Completed \textbf{6+ iOS release cycles} with \textbf{98\% on-time} delivery accuracy.
+  \item Authored technical specifications for \textbf{3 clients}, resulting in \textbf{$\sim$25\% fewer scope changes}.
+  \item Contributed to \textbf{tvOS / SIP-VoIP} application features and performance optimization.
+\end{itemize}
+
+\vspace{2.5pt}
+
+% Job 6
+\begin{tabularx}{\linewidth}{@{} X r @{}}
+  {\fontsize{8.9pt}{10.5pt}\selectfont\bfseries\color{navyhead} Senior iOS Developer} \ $|$ \ {\fontsize{8.5pt}{10.5pt}\selectfont\color{accentblue}\textbf{Harmis Technology}} & {\fontsize{8.0pt}{10pt}\selectfont\color{mutedgray} Jul 2015 -- Jan 2018 \ $|$ \ Ahmedabad, India} \\
+\end{tabularx}
+\begin{itemize}
+  \fontsize{8.2pt}{10.2pt}\selectfont\color{darktext}
+  \item Developed \textbf{8+ native iOS apps} using Objective-C and Swift for client deployments.
+  \item Engineered REST networking layers delivering \textbf{$\sim$30\% lower API latency}.
+  \item Maintained production reliability at \textbf{$\sim$99.5\% crash-free sessions}.
+\end{itemize}
+
+% --- KEY PROJECTS ---
+\sectionheader{KEY PROJECTS}
+\begin{itemize}
+  \fontsize{8.3pt}{10.5pt}\selectfont\color{darktext}
+  \item \textbf{\color{navyhead}Major Indian OTT Streaming Platform (iOS):} Built with AVFoundation, DRM protection, AirPlay, and Chromecast support.
+  \item \textbf{\color{navyhead}Biometric Identity / DLT Security Platform:} Decentralized identity with Face ID / Touch ID biometrics, cryptographic key management, and encrypted portable storage.
+  \item \textbf{\color{navyhead}Healthcare React Native Platform:} Cross-platform solution featuring encrypted messaging and dedicated iPad experience.
+  \item \textbf{\color{navyhead}Offline-First Inspection / Audit System:} Resilient field-audit architecture built for offline workflows and reliable synchronization.
+\end{itemize}
+
+% --- OPEN SOURCE (NATIVE COCOAPODS FIRST) ---
+\sectionheader{OPEN SOURCE}
+\begin{itemize}
+  \fontsize{8.3pt}{10.5pt}\selectfont\color{darktext}
+  \item \textbf{\color{navyhead}SmartBottomBar (CocoaPods):} Native iOS bottom navigation component in Swift, SwiftUI, and Objective-C --- \href{https://github.com/bhavesh2706/smart-bottom-bar-ios}{\textbf{\color{accentblue}GitHub}}
+  \item \textbf{\color{navyhead}react-native-smart-bottom-bars:} NPM cross-platform twin of SmartBottomBar for React Native --- \href{https://www.npmjs.com/package/react-native-smart-bottom-bars}{\textbf{\color{accentblue}NPM Package}}
+  \item \textbf{\color{navyhead}@bhavesh2706/react-native-smart-image:} React Native image component package --- \href{https://www.npmjs.com/package/@bhavesh2706/react-native-smart-image}{\textbf{\color{accentblue}NPM Package}}
+  \item \textbf{\color{navyhead}react-native-smart-dropdown:} Customizable React Native dropdown component --- \href{https://www.npmjs.com/package/react-native-smart-dropdown}{\textbf{\color{accentblue}NPM Package}}
+  \item \textbf{\color{navyhead}react-native-smart-otp:} React Native OTP / authentication UI package --- \href{https://www.npmjs.com/package/react-native-smart-otp}{\textbf{\color{accentblue}NPM Package}}
+\end{itemize}
+
+% --- EDUCATION ---
+\sectionheader{EDUCATION}
+\begin{tabularx}{\linewidth}{@{} X r @{}}
+  {\fontsize{8.9pt}{10.5pt}\selectfont\bfseries\color{navyhead} Master of Computer Applications (MCA)} & {\fontsize{8.2pt}{10pt}\selectfont\color{mutedgray} 2012 -- 2015} \\
+  {\fontsize{8.3pt}{10.2pt}\selectfont\color{darktext} Government Engineering College, Ajmer, India} & \\
+\end{tabularx}
+
+% --- ADDITIONAL INFORMATION ---
+\sectionheader{ADDITIONAL INFORMATION}
+\begin{tabularx}{\linewidth}{@{} p{2.6cm} X @{}}
+  {\bfseries\color{navyhead}\fontsize{8.3pt}{10.2pt}\selectfont Availability:} & {\fontsize{8.3pt}{10.2pt}\selectfont\color{darktext} Immediate joiner $\cdot$ Full-time \& Freelance $\cdot$ Remote worldwide $\cdot$ Relocation open} \\
+  {\bfseries\color{navyhead}\fontsize{8.3pt}{10.2pt}\selectfont Domains:} & {\fontsize{8.3pt}{10.2pt}\selectfont\color{darktext} Healthcare, FinTech, Media/OTT, Enterprise, Security, Logistics, Communication} \\
+  {\bfseries\color{navyhead}\fontsize{8.3pt}{10.2pt}\selectfont Languages:} & {\fontsize{8.3pt}{10.2pt}\selectfont\color{darktext} English (Professional), Hindi (Native), Gujarati (Native)} \\
+\end{tabularx}
+
+\end{document}
